@@ -93,7 +93,7 @@ All features are client-side and do not affect gameplay.
 ### General
 - Friend service has been improved to be more sane.
 - For some features, new checkboxes are added to the settings panel. Some of these settings can be found under the new Game tab. Game settings in the General panel have been moved to the Game panel.
-- T*v*rn K**p*r and B**tl*gg*r have been reverted to Escort and Consort; their role icons and all associated strings have also been reverted.
+- T\*v\*rn K\*\*p\*r and B\*\*tl\*gg\*r have been reverted to Escort and Consort; their role icons and all associated strings have also been reverted.
 - Some string changes from the October 2024 update have been reverted.
 
 Not everything may be listed here. Go find the others out!
