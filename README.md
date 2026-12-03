@@ -33,7 +33,7 @@ All features are client-side and do not affect gameplay.
 - In non-custom lobbies, the full role list will always be available regardless of how many users are in the lobby.
 - Role descriptions are now displayed on hover instead of on click.
 - In custom lobbies, the limit for non-unique roles, including random roles, is removed. Faction limits remain. Some other restrictions are also removed.
-- In the party and pre-game lobbies, user names are colored based on your relationship with them: gold for you, light green for best friends, light blue for friends, red for blocked users, and gray for others. <br>This applies to both chat and the user list.
+- In the party and pre-game lobbies, user names are colored based on your relationship with them: gold for you, light green for best friends, light blue for friends, red for blocked users, and gray for others. This applies to both chat and the user list.
 - In the end-game lobby, user names in the chat are numbered according to the player's position and colored based on the player's initial role.
 - Users in the party and pre-game lobbies now have friend and block buttons. You can add or remove friends, accept or decline friend requests, block or unblock users, or privately communicate with your friends.
 - In the party and pre-game lobbies, the blocked users will be automatically muted.
