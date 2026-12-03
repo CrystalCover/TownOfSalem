@@ -54,11 +54,11 @@ All features are client-side and do not affect gameplay.
 <br>These can be toggled in settings; they are disabled by default.
 - In the role list panel: Neutral Chaos is no longer visible under Any. Random Mafia now covers Mafia Deception, Mafia Killing, and Mafia Support, instead of individual Mafia roles. Random Neutral now covers Neutral Benign, Neutral Chaos, Neutral Evil, and Neutral Killing, instead of individual Neutral roles. Pestilence is now visible under Neutral Chaos. Juggernaut is now visible under Neutral Killing.
 - Players' avatars now have position sprite tags above their names.
-This can be toggled in settings; it is enabled by default.
+<br>This can be toggled in settings; it is enabled by default.
 - Forgers now have a Forged Will button next to the Last Will button to edit the forged will at any time.
 - Pressing the Escape key will no longer undo the changes on the forged will while editing it.
 - During the night phase, chat messages sent by players or roles will have a colored background if the sender's role is known.
-This can be toggled in settings; it is enabled by default.
+<br>This can be toggled in settings; it is enabled by default.
 - The Necronomicon and the full moon notices will no longer display if the Coven (for the former), the Werewolf (for the latter), or the Juggernaut (for the latter) cannot appear in the game.
 - Jail lock and blood drop animations can now be toggled in settings; they are enabled by default.
 - If you end up visiting a jailed player as an Arsonist, they will no longer appear doused.
